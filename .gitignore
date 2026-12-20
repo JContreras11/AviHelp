@@ -65,3 +65,9 @@ prod.log
 
 # backups de DB (data real, NUNCA versionar)
 backups/
+node_modules/
+.env.*
+!.env.example
+*.key
+.playwright-token
+.next*/
